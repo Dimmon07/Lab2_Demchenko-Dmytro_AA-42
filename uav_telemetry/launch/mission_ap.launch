@@ -1,0 +1,5 @@
+<launch>
+  <node pkg="uav_telemetry" type="mission_ap" name="mission_ap" output="screen">
+    <rosparam command="load" file="$(find uav_telemetry)/config/points_ap.yaml" />
+  </node>
+</launch>
